@@ -1,6 +1,6 @@
 # epub-manga-fixer
 
-A lightweight Python script that rebuilds image-only manga and comic EPUBs to clean fixed-layout EPUB 3 files that open properly in Apple Books.
+Lightweight Python script that rebuilds image-only manga and comic EPUBs to clean fixed-layout EPUB 3 files that open properly in Apple Books.
 
 What It Fixes:
 * Screen Overflow: Fixes pages that overflow the screen, eliminating doubled page counts and blank pages
